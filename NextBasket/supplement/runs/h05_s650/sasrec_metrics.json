@@ -1,0 +1,70 @@
+{
+  "metrics": {
+    "ndcg_at_10": 0.1731952163519303,
+    "recall_at_20": 0.16385571566823626,
+    "hit_rate_at_20": 0.7111609646662927,
+    "catalog_coverage_at_20": 0.13724562233790819
+  },
+  "population": {
+    "samples_total": 3636,
+    "samples_eligible": 3566,
+    "empty_positive_samples": 70,
+    "empty_positive_fraction": 0.019251925192519254,
+    "target_item_occurrences": 71306,
+    "outside_catalog_target_items": 6805,
+    "outside_catalog_target_fraction": 0.09543376433960676,
+    "catalog_size": 4226,
+    "unique_recommended_products_at_20": 580,
+    "short_predictions_all": 0,
+    "short_predictions_eligible": 0
+  },
+  "model": "sasrec",
+  "split": "validation",
+  "best_epoch": 5,
+  "epochs_run": 5,
+  "seed": 650,
+  "training_samples": 20555,
+  "initial_parameter_sha256": "1802a267e6288a127744718d7dcf59f80f59999af242e07709c5139dcbc90c28",
+  "training_seconds": 133.3455205999926,
+  "validation_seconds_all_epochs": 7.522568000000319,
+  "peak_gpu_allocated_mb": 36.5576171875,
+  "observed_process_rss_mb": 1698.12109375,
+  "parameters": 809088,
+  "valid_id_rate": 1.0,
+  "duplicate_id_rate": 0.0,
+  "short_output_count": 0,
+  "checkpoint_reload_rankings_match": true,
+  "checkpoint_reload_samples": 3636,
+  "checkpoint_sha256": "282a7cf9a04238fe83ff52b159ae356ef2f4930abb26d69f7f986926d7a104e7",
+  "prediction_sha256": "2f00c6d67e0f10d2dc9f255521ed45ed1af994ee8e12705cec7750a6bbf1213c",
+  "history_limit": 5,
+  "effective_config_sha256": "4bf7b13f670fa66aba92cecf048ce174b5edf9578e2cba9d8e966b210075333f",
+  "config_sha256": "6b34b10284b939c3b0e8cfdf318bf9afda382e3be1dfbf39b82a1123cc7a07a0",
+  "code_file_sha256": "3b29909e1a5cf1e907345c187df46250d9ac92a407096e157a72c8715ade03c7",
+  "environment": {
+    "python": "3.10.18",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_runtime": "12.6"
+  },
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/train_samples.parquet",
+      "sha256": "ab9ccdb1b8e188b07fde5e78acb16aafaf2a58d7738ba04cd146ccc4546cf185"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ]
+}

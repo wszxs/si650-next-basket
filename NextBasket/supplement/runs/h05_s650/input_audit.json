@@ -1,0 +1,18 @@
+{
+  "train": {
+    "samples": 20555,
+    "empty_positive_samples": 0,
+    "history_truncated_samples": 9904,
+    "unknown_history_item_occurrences": 0,
+    "retained_history_item_occurrences": 1569236,
+    "within_basket_item_truncation": 0
+  },
+  "validation": {
+    "samples": 3636,
+    "empty_positive_samples": 70,
+    "history_truncated_samples": 2482,
+    "unknown_history_item_occurrences": 7969,
+    "retained_history_item_occurrences": 317712,
+    "within_basket_item_truncation": 0
+  }
+}

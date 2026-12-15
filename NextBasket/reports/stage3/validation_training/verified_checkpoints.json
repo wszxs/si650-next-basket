@@ -1,0 +1,85 @@
+{
+  "split": "validation",
+  "selection": "highest complete-validation nDCG@10 across five epochs; earliest wins ties",
+  "seed": 650,
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/train_samples.parquet",
+      "sha256": "ab9ccdb1b8e188b07fde5e78acb16aafaf2a58d7738ba04cd146ccc4546cf185"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ],
+  "training_samples": 20555,
+  "validation_samples": 3636,
+  "checkpoints": {
+    "sasrec": {
+      "path": "outputs/stage3/checkpoints/sasrec.pt",
+      "sha256": "f91b4f7abc628bf5ddda0d8b8a31a0725aea61cf2e3527cde8412a67ed402e7b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    },
+    "semantic": {
+      "path": "outputs/stage3/checkpoints/semantic.pt",
+      "sha256": "17efc9c66a984ddf640d3bb7d1c968f0bde1b0f2d2c8ca8b674ca0db2a276ec0",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 1
+    },
+    "random": {
+      "path": "outputs/stage3/checkpoints/random.pt",
+      "sha256": "71aeb6b24881698ddf0058bcfb6faf5b3efbe6a51f960dac2ff87bdb73bd8a9b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    }
+  },
+  "generator_initial_parameter_sha256": "8601d99f23600d122a455405440def9054e6cff98ae39c8d80f1d16fdeb926d1",
+  "matched_epoch_orders": true,
+  "semantic_minus_permuted": {
+    "ndcg_at_10": 0.05793929711792653,
+    "recall_at_20": 0.05888029111783627,
+    "hit_rate_at_20": 0.09310151430173863,
+    "catalog_coverage_at_20": 0.05726455276857548
+  },
+  "verified_prediction_files": 6,
+  "files_sha256": {
+    "scripts/train_stage3_recommendation.py": "ee11f89fe314bf60e0c64c990a312455f0f77a4d106a2aead66a264451adf66e",
+    "scripts/neural_recommendation.py": "40e0d3a5bd740b30a802a1d3189f9369d834aff4622612c8e9372875fe188355",
+    "scripts/stage3_common.py": "7ddc4b6c200aa6448749d65682dcf513345af3bc7f0696c8d1170079f044ef06",
+    "scripts/evaluation.py": "be50faffbf8134ba6ff9350f33a3571e58499d091355318bf0cd8f351f987b8a",
+    "scripts/verify_validation_training.py": "3e14edd89bbb53e5835821051278b26fe5fa749e41312f3de715d267f16e6d8c",
+    "configs/stage3.json": "6b34b10284b939c3b0e8cfdf318bf9afda382e3be1dfbf39b82a1123cc7a07a0",
+    "outputs/stage3/product_codes.npz": "3b29909e1a5cf1e907345c187df46250d9ac92a407096e157a72c8715ade03c7",
+    "reports/stage3/input_audit.json": "93dcde2b4f3c9699bbf0aa6f012c1f4382bbdc2b80389b588f4e525faeadd702",
+    "reports/stage2/recommendation_random_metrics.json": "b01567d8a7104011c3c2fdaccae644e3de031d518be53bea257369b8d88bad72",
+    "outputs/stage2/recommendation_random_validation.jsonl": "51cb2ba7ab36f2a86eba73f068949ea06d063b37da6090bc0411b2fb55048cd8",
+    "reports/stage2/recommendation_popularity_metrics.json": "b85e6231a0d5e85e942efeb941df5d065a7e61a4cf218e135460ae914fc1e55e",
+    "outputs/stage2/recommendation_popularity_validation.jsonl": "ec8fb6d1909277f61016f7007604848073dae1fd5113628de39521fc92b0067a",
+    "reports/stage2/recommendation_repurchase_metrics.json": "bde88cdddccb7149c97b75a6d45f9c7a03542eb7f9e93624f17b3ae6b4f240b3",
+    "outputs/stage2/recommendation_repurchase_validation.jsonl": "6e3acf12c81b704849afc5bb95e1bc8ec4553ca3c4e58952c57f9299fd2c5e4a",
+    "reports/stage3/sasrec_metrics.json": "eedcf3a02cc8656fab3a80226a90cffe8d772d4029f1f888800673a640684bcd",
+    "outputs/stage3/recommendation_sasrec_validation.jsonl": "ea65d86980fd75478f0510b05caa264941c0ff4aa83b1e9bca82eaeb3be9af3c",
+    "reports/stage3/sasrec_learning_curve.json": "a85b457f3b396191415e45e97b01dde953906b66b803d6abd420d2627cfe414b",
+    "reports/stage3/sasrec_per_sample.csv": "8edae473a92c9e0271b9e3977d719bffd72006cdae77f86c829651dbea7424a4",
+    "reports/stage3/semantic_metrics.json": "cbda20a3ec6df8fe50dc62d29188ea1d3fab84b7a6ea00eee2332add5acabbaf",
+    "outputs/stage3/recommendation_semantic_validation.jsonl": "6b921df57fcad011e264bb98c8d419878e4d001fbeb91c34518096fb658d45f6",
+    "reports/stage3/semantic_learning_curve.json": "7a0e75e27cd5a46aa2892cf09493198da2adc42f7cfebf86fe31caaf2359da5f",
+    "reports/stage3/semantic_per_sample.csv": "3043b2a7517e20d57cb5521844557ec29fc80272b883ebe85765d9b6218a8df4",
+    "reports/stage3/random_metrics.json": "fc6379553d4ee204424549587004c746a0a06c212de0c7e58b580ba0c916425d",
+    "outputs/stage3/recommendation_random_validation.jsonl": "8d6d154c3bd9665aad46c6e4d3a3dbff5779ef3dca71c341428a54c2b61a4ee3",
+    "reports/stage3/random_learning_curve.json": "c0e5ac6e7c15c9391f07658ab49bbb3aba8f0f7ce70bb7943b2f8305a87f19c5",
+    "reports/stage3/random_per_sample.csv": "ac622a3806a7a69c0104e84578f2056141961e87e8315938de74d11f3a62543c"
+  }
+}

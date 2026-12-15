@@ -1,0 +1,40 @@
+{
+  "eligible_baskets": 6198,
+  "eligible_customers": 2576,
+  "history_over_20": 1717,
+  "repeat": {
+    "baskets": 5661,
+    "occurrences": 63874
+  },
+  "new_to_user": {
+    "baskets": 4849,
+    "occurrences": 52750
+  },
+  "population": {
+    "samples_total": 6372,
+    "samples_eligible": 6198,
+    "empty_positive_samples": 174,
+    "empty_positive_fraction": 0.027306967984934087,
+    "target_item_occurrences": 148292,
+    "outside_catalog_target_items": 31668,
+    "outside_catalog_target_fraction": 0.21355164135624308,
+    "catalog_size": 4226,
+    "short_predictions_all": 0,
+    "short_predictions_eligible": 0
+  },
+  "methods": 13,
+  "verified_lists": 82836,
+  "items_per_list": 20,
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 650,
+    "unit": "customer",
+    "metrics": [
+      "ndcg_at_10",
+      "recall_at_20"
+    ],
+    "interval": "percentile 95%, unadjusted"
+  },
+  "protocol_sha256": "0ced23da81dda55808fffa7adfbbe841d741c3ddb49fa969fe007fc71f8a2976",
+  "comparison_sha256": "76cb46ad5243cbccceaa1abbc4b384fd039ad28528dd59b598bad476f673d28d"
+}

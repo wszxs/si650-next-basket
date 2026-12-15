@@ -1,0 +1,63 @@
+{
+  "scope": "Validation only. Full repurchase order, popularity or model completion.",
+  "command": "python -B supplement/stage1.py",
+  "base_git_commit": "5cfb2f91ca2b7183ac88b316c3fcc3c5c13c6b59",
+  "history": "Full ordered history for repurchase. Neural inputs and recent controls use last 20.",
+  "controls": "Personal basket frequency or summed 0.9**age. Ties by ID or training frequency then ID. Popularity fallback.",
+  "checkpoints": {
+    "sasrec": {
+      "path": "outputs/stage3/checkpoints/sasrec.pt",
+      "sha256": "f91b4f7abc628bf5ddda0d8b8a31a0725aea61cf2e3527cde8412a67ed402e7b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    },
+    "semantic": {
+      "path": "outputs/stage3/checkpoints/semantic.pt",
+      "sha256": "17efc9c66a984ddf640d3bb7d1c968f0bde1b0f2d2c8ca8b674ca0db2a276ec0",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 1
+    },
+    "random": {
+      "path": "outputs/stage3/checkpoints/random.pt",
+      "sha256": "71aeb6b24881698ddf0058bcfb6faf5b3efbe6a51f960dac2ff87bdb73bd8a9b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    }
+  },
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ],
+  "manifest_sha256": "ec83b3fdd78ad7db75888ed44e679011e702c1aada66e0da3199e640109f26d1",
+  "comparisons_passed": 6,
+  "output_sha256": {
+    "repurchase_popularity.jsonl": "0e9b6d22fe6fc40685fa6db08afc3c762444e1c12f26a806c40532ddfe7b2f78",
+    "repurchase_sasrec.jsonl": "e7cea4fd8b9f8166372d7209be038788ab89627c4c35230e66ffb0ad74798ae8",
+    "repurchase_semantic_beam50.jsonl": "a3b3b81aaedc5ee57f3db5c98240d637a95bd77d7e4150bc7914c2261960dc64",
+    "recent20_frequency.jsonl": "6b8ff40eba74972d200fb31b357f03659584d272a87052dfc6471aff6eb64c84",
+    "recent20_decay_id_tie.jsonl": "01254d23363ebb42c0dbdce48afcc87866415459b56c5e1323e44acf0f22e9bb",
+    "recent20_decay_popularity_tie.jsonl": "d094ca8e51705d6fb7eb01f944ab4efb90de08baab37488d04081215b5d3e5f1"
+  },
+  "script_sha256": "718c727fe0fcccc542d0520b12cdab60f901661f9579bb846a51cefbeb51e1a2",
+  "fill_candidates": 367,
+  "device": "cpu",
+  "beam_width": 50,
+  "model_seed": 650,
+  "python": "3.10.18",
+  "torch": "2.12.0+cpu",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6"
+}

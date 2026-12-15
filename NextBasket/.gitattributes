@@ -1,0 +1,10 @@
+# The experiment verifies SHA-256 on the exact archived bytes, including newlines.
+* -text
+*.md text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.npz binary
+*.npy binary
+*.pt binary
+*.xlsx binary
+*.parquet binary

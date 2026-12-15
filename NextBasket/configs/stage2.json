@@ -1,0 +1,39 @@
+{
+  "protocol_version": "1.0",
+  "evaluation_split": "validation",
+  "seed": 650,
+  "recommendation": {
+    "ndcg_k": 10,
+    "recall_k": 20,
+    "hit_rate_k": 20,
+    "coverage_k": 20,
+    "aggregation": "macro over target baskets with nonempty catalog-intersection positives",
+    "coverage": "distinct top20 products over eligible baskets / size of training catalog",
+    "short_predictions": "allowed; missing positions have zero gain; report count",
+    "frequency_unit": "one occurrence per distinct product per basket",
+    "global_counts": "training baskets only",
+    "personal_counts": "strictly earlier observed baskets; rolling history",
+    "repurchase_fallback": "append training popularity, excluding already ranked items"
+  },
+  "search": {
+    "ndcg_k": 10,
+    "exact_precision_k": 10,
+    "gains": {"E": 1.0, "S": 0.1, "C": 0.01, "I": 0.0},
+    "ndcg_aggregation": "macro over queries with IDCG > 0",
+    "precision_aggregation": "macro over every query; denominator always 10",
+    "candidate_policy": "score every saved candidate exactly once",
+    "bm25_reference": "rank-bm25==0.2.2 BM25Okapi defaults",
+    "bm25_parameters": {"k1": 1.5, "b": 0.75, "epsilon": 0.25},
+    "idf_corpus": "unique products in the frozen ESCI training candidates only",
+    "unseen_training_term_idf": 0.0,
+    "tokenization": "Unicode NFKC + casefold + regex \\w+; no stopword removal or stemming",
+    "text": "full frozen Stage 1 combined text; no new truncation"
+  },
+  "prediction_contract": {
+    "format": "JSONL: task, model, split, sample_id, items[{product_id, score}]",
+    "ranking": "descending finite score; ties broken lexicographically by product_id",
+    "missing_or_extra_samples": "error",
+    "duplicate_or_out_of_universe_items": "error",
+    "test_set_policy": "no test scoring in Stage 2"
+  }
+}

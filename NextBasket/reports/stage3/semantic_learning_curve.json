@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 7.875391410395224,
+    "training_seconds": 53.871003300000666,
+    "amp_skipped_steps": 0,
+    "order_sha256": "5b47b9cd8af4dc78f87f95d7d970e4ea95c44a69dde24ff95e5c981603f65709",
+    "validation_seconds": 6.324840799999947,
+    "ndcg_at_10": 0.12688473291009628,
+    "recall_at_20": 0.1201739928202952,
+    "hit_rate_at_20": 0.6225462703309029,
+    "catalog_coverage_at_20": 0.07146237576904875
+  },
+  {
+    "epoch": 2,
+    "training_loss": 7.439478848735018,
+    "training_seconds": 54.73024239999995,
+    "amp_skipped_steps": 0,
+    "order_sha256": "1046ad86e04cb216a14406692921c1a9dfbc82541f41023b488333cf082564b8",
+    "validation_seconds": 6.200238399999762,
+    "ndcg_at_10": 0.1435345338921721,
+    "recall_at_20": 0.13616627893850705,
+    "hit_rate_at_20": 0.6592821088053842,
+    "catalog_coverage_at_20": 0.09749171793658305
+  },
+  {
+    "epoch": 3,
+    "training_loss": 7.32044211109025,
+    "training_seconds": 49.57478760000049,
+    "amp_skipped_steps": 0,
+    "order_sha256": "220e74ff6d3d6e92f5766f3462acc3039acf1d5dbf37ee20bb203d3f75cb5eba",
+    "validation_seconds": 6.35583349999979,
+    "ndcg_at_10": 0.14982393635612692,
+    "recall_at_20": 0.14200194712035696,
+    "hit_rate_at_20": 0.6713404374649468,
+    "catalog_coverage_at_20": 0.12020823473734027
+  },
+  {
+    "epoch": 4,
+    "training_loss": 7.246495366473466,
+    "training_seconds": 48.27585140000065,
+    "amp_skipped_steps": 1,
+    "order_sha256": "ddef821ff082bdd381795a483b3bbcd3e4bfd8440a00f24fe97cc4d275de04a0",
+    "validation_seconds": 6.018026699999609,
+    "ndcg_at_10": 0.1552677181215907,
+    "recall_at_20": 0.14530740421398525,
+    "hit_rate_at_20": 0.6550757150869322,
+    "catalog_coverage_at_20": 0.13156649313771887
+  },
+  {
+    "epoch": 5,
+    "training_loss": 7.184862016813797,
+    "training_seconds": 56.65383479999946,
+    "amp_skipped_steps": 0,
+    "order_sha256": "5e4686a92fa0fb06a8b0cb1ecda03c065b10ce7632810e673e728a0843d8589c",
+    "validation_seconds": 5.792336599999544,
+    "ndcg_at_10": 0.16216025950961518,
+    "recall_at_20": 0.15608547597188574,
+    "hit_rate_at_20": 0.6859226023555804,
+    "catalog_coverage_at_20": 0.15049692380501656
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "split": "validation",
+  "runs": 11,
+  "total_epochs": 55,
+  "a2_difference": "5 minus 20 baskets, seed 650, identical data, padding and encoder size",
+  "a4": "Sample SD across three training seeds with codes and permutation fixed, 20 baskets",
+  "intervals": "Paired 95% percentile by customer, 5000 resamples with seed 650 per comparison, unadjusted",
+  "reference_for_repeat": "all earlier baskets, regardless of input window",
+  "audit_sha256": "7b1845549165553c3ef1521471665e469be2eb9b0d45fdb399a3ac5c603e1372",
+  "analysis_sha256": "64337417e2f7570908a19d0a8583bf4ca69073f0dd296ae989ccceab3ce23eec",
+  "measures_sha256": "89f2681df98faf804f0780b8f596bbad1303f7f9a66457ad79c70875ece21f43",
+  "derived": {
+    "a2_5_minus_20.csv": "9aa22e68e1f6d8622438c1756ba85f3256e9208a7366c8bf1093e080b99f5b71",
+    "a2_windows.csv": "29439b245f47c78164806a2314529decedd34a25b3da85d2198e75c5f674fafc",
+    "a4_common_misses.csv": "9f97f35d9c39cb901e8d3b0a7588b15f66ef2cc4a5054afafc09dff9d6f1bb79",
+    "a4_paired.csv": "d3ff95d221ddda670e9242e1fd6e194575dceb079d19505e57089900083e18e8",
+    "a4_seeds.csv": "314cbffeb18280069f752f4f88f3d50d01b37a3eb46854a4a34213ccb5c4fcca",
+    "learning_curves.csv": "4cff8c6a5864315964b289cf71c62eb809fe1185f3234ac840b7bd7d8c444649",
+    "neural_validation.csv": "01a2bbf74fbc162383d4710a82edf9f22905627a22a67be24accfa10bf9fa803"
+  }
+}

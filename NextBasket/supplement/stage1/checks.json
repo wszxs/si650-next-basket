@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "split": "validation",
+  "methods_rescored": 12,
+  "original_files_checked": 26,
+  "predictions_per_method": 3636,
+  "eligible": 3566,
+  "customers": 1713,
+  "previous_summary_and_intervals_match": true,
+  "repeat_order_and_recall_unchanged": true,
+  "previous_bins_and_prefix_counts_match": true,
+  "bootstrap": {
+    "unit": "customer",
+    "draws": 5000,
+    "seed": 650,
+    "interval": "unadjusted paired percentile 95%"
+  },
+  "scripts": {
+    "measures.py": "89f2681df98faf804f0780b8f596bbad1303f7f9a66457ad79c70875ece21f43",
+    "audit_stage1.py": "6bca70517ffb1958caa30b03d3bb1f5a80942a1a6ec03232ba983ebbc477815a"
+  },
+  "derived_csv": {
+    "common_misses.csv": "cfd873f126c205ee3715043825d91723c4418b9d5074f4b151024457995c9355",
+    "fill_impact.csv": "ae03de1a5e2db0290419bae105fb28a9ec4a999349318224d0e92e4cc7bcfb5b",
+    "paired.csv": "e64370f63002c3e366df70b39cf704214a449921b094088c00bd09b5a1753a94",
+    "recent20_decay_id_tie_eligible.csv": "61d57616da0293f058bd4d9a412b27b334e4535a1f2dab00d067a331b18b86d7",
+    "recent20_decay_id_tie_per_sample.csv": "eea3b9d230fa1e99b01dedcbff30cb524865a46d2a603e8cabc87695446401ec",
+    "recent20_decay_popularity_tie_eligible.csv": "2a4ab168277924821315515a807bb9ac4ae40f0f3e467747a2fec667cb73af1d",
+    "recent20_decay_popularity_tie_per_sample.csv": "ab166830742f964c8b64ad0a3b9aa249a53c6d3133fd1aa8c3dede7bc7f47ef3",
+    "recent20_frequency_eligible.csv": "21a9ca7f3798ea73de783e4f21f0e244ba0ad047f84c32e9883dd9b3a3b6e69f",
+    "recent20_frequency_per_sample.csv": "277156df423346dee740febf729111776a824edac46e2ab00e562e0dab350a71",
+    "repeat_bins.csv": "ac123635e00bc9a11418c753ece1c669754f22d30c027fefce26f6b5c924b5ce",
+    "repurchase_popularity_eligible.csv": "a65c82bb93577421c9ef36c509cb3adfb39aea669628a66a70627a6eb3a3c5f1",
+    "repurchase_popularity_per_sample.csv": "2fd82ee221117df6966c217baf3a189c25dbc1b70eda068e4c7a5b05daf2ed36",
+    "repurchase_sasrec_eligible.csv": "51dd399b10b72d71f54199376201459fffd41e58ad10466cf47f05b1b99a5c91",
+    "repurchase_sasrec_per_sample.csv": "8db9cc6236aba9602e4b9173d6e2ad54a4689926c758981580f64023ee8f5fbd",
+    "repurchase_semantic_beam50_eligible.csv": "c05c610229ab527ba055bd83bb1466c3682b97ded99ab54290dc64b487268262",
+    "repurchase_semantic_beam50_per_sample.csv": "f86bf8d8c0a4a9611e4e66418facaa3766e4fb736e1c3dd730cdcd49167862d8",
+    "summary.csv": "c90f2002c79cb0c3b4ecf8bfd774ff840986f2dd3cc2a094fcf2f5697ff3218e"
+  }
+}

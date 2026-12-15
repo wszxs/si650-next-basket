@@ -1,0 +1,18 @@
+method,ndcg_at_10,recall_at_20,hit_rate_at_20,catalog_coverage_at_20,split,method_label,group
+uniform,0.00422322988943,0.00432300120802,0.0802019068985,1.0,validation,Uniform random,Original
+popularity,0.0850923272574,0.0771178611597,0.567302299495,0.00473260766682,validation,Popularity,Original
+repurchase,0.269501593536,0.267573255452,0.799214806506,0.623994320871,validation,Repurchase,Original
+sasrec,0.162805610827,0.155692654267,0.691250701066,0.133222905821,validation,Basket SASRec,Original
+permuted,0.104220962392,0.097205184854,0.592821088054,0.0932323710364,validation,Permuted ID · beam,Original
+semantic,0.16216025951,0.156085475972,0.685922602356,0.150496923805,validation,Semantic ID · beam,Original
+repurchase20,0.274504853108,0.274480700806,0.799495232754,0.628253667771,validation,Repurchase · last 20,Additional
+exact_permuted,0.110354804302,0.110032308627,0.619461581604,0.0844770468528,validation,Permuted ID · exact,Additional
+exact_semantic,0.166046146442,0.163666774959,0.708356702187,0.140795078088,validation,Semantic ID · exact,Additional
+history_popularity,0.304267460741,0.300914903074,0.828939988783,0.505915759584,validation,History + popularity,Additional
+history_permuted,0.305746760345,0.305163283428,0.836231071228,0.507335541884,validation,History + permuted ID,Additional
+history_semantic,0.306386076096,0.305611004339,0.831744251262,0.512541410317,validation,History + semantic ID,Additional
+discovery,0.30638607609580726,0.3005666603907311,0.8297812675266405,0.5026029342167534,validation,Hybrid + discovery slot,Additional
+repurchase_sasrec,0.269430866385,0.268407969815,0.800336511497,0.625177472788,validation,SASRec fill,Supplement
+repurchase_semantic_beam50,0.269470690195,0.268048693081,0.800336511497,0.627543776621,validation,Semantic fill · beam 50,Supplement
+recent20_decay_id_tie,0.290640258924,0.294928979374,0.812394840157,0.661145291055,validation,Decay · ID tie,Supplement
+recent20_decay_popularity_tie,0.30079032918,0.299315894392,0.820527201346,0.616895409371,validation,Decay · popularity tie,Supplement

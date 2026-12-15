@@ -1,0 +1,5 @@
+/rebuild/
+/models/.cache/
+/models/sentence_encoder/
+/data/interim/
+/data/raw/*

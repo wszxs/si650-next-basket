@@ -1,0 +1,5 @@
+split,method,common_exact_misses,same_first_token,same_two_tokens,first_token_rate,two_token_rate
+validation,permuted,55919,35011,4239,0.626102040,0.075806077
+validation,semantic,55919,26730,6220,0.478012840,0.111232318
+test,permuted,103280,56284,6571,0.544965143,0.063623160
+test,semantic,103280,44542,8626,0.431274206,0.083520527

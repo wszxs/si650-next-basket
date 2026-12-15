@@ -1,0 +1,140 @@
+{
+  "raw_rows": 1067371,
+  "sheet_rows": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "clean_rows": 776596,
+  "clean_users": 5852,
+  "clean_products": 4621,
+  "invoices": 36594,
+  "baskets": 36415,
+  "catalog_products": 4226,
+  "catalog_empty_descriptions": 0,
+  "same_time_orders_merged": 179,
+  "invoices_with_multiple_times": 64,
+  "all_samples": 30563,
+  "cleaning": [
+    {
+      "rule": "missing_customer_id",
+      "before_rows": 1067371,
+      "removed_rows": 243007,
+      "remaining_rows": 824364
+    },
+    {
+      "rule": "missing_invoice_product_or_time",
+      "before_rows": 824364,
+      "removed_rows": 0,
+      "remaining_rows": 824364
+    },
+    {
+      "rule": "cancelled_invoice",
+      "before_rows": 824364,
+      "removed_rows": 18744,
+      "remaining_rows": 805620
+    },
+    {
+      "rule": "nonpositive_or_missing_quantity",
+      "before_rows": 805620,
+      "removed_rows": 0,
+      "remaining_rows": 805620
+    },
+    {
+      "rule": "nonpositive_or_missing_price",
+      "before_rows": 805620,
+      "removed_rows": 71,
+      "remaining_rows": 805549
+    },
+    {
+      "rule": "non_merchandise_code",
+      "before_rows": 805549,
+      "removed_rows": 2898,
+      "remaining_rows": 802651
+    },
+    {
+      "rule": "exact_duplicate_raw_row",
+      "before_rows": 802651,
+      "removed_rows": 26055,
+      "remaining_rows": 776596
+    },
+    {
+      "rule": "outside_study_dates",
+      "before_rows": 776596,
+      "removed_rows": 0,
+      "remaining_rows": 776596
+    }
+  ],
+  "splits": [
+    {
+      "split": "train",
+      "transaction_rows": 528594,
+      "users": 4908,
+      "products": 4226,
+      "baskets": 25463,
+      "samples_with_history": 20555,
+      "no_history_baskets": 4908,
+      "main_metric_samples": 20555,
+      "empty_positive_samples": 0,
+      "empty_positive_fraction": 0.0,
+      "target_item_occurrences": 404838,
+      "in_catalog_target_item_occurrences": 404838,
+      "outside_catalog_target_item_occurrences": 0,
+      "target_catalog_coverage": 1.0,
+      "repeat_fraction_all_target_items": 0.43527534470578355,
+      "repeat_fraction_in_catalog_positives": 0.43527534470578355,
+      "median_baskets_per_user_in_split": 3.0,
+      "median_basket_size": 15.0,
+      "median_history_baskets": 5.0,
+      "first_target_time": "2009-12-01 07:46:00",
+      "last_target_time": "2011-05-31 15:41:00"
+    },
+    {
+      "split": "validation",
+      "transaction_rows": 79978,
+      "users": 1944,
+      "products": 2811,
+      "baskets": 3952,
+      "samples_with_history": 3636,
+      "no_history_baskets": 316,
+      "main_metric_samples": 3566,
+      "empty_positive_samples": 70,
+      "empty_positive_fraction": 0.019251925192519254,
+      "target_item_occurrences": 71306,
+      "in_catalog_target_item_occurrences": 64501,
+      "outside_catalog_target_item_occurrences": 6805,
+      "target_catalog_coverage": 0.9045662356603932,
+      "repeat_fraction_all_target_items": 0.5252012453369983,
+      "repeat_fraction_in_catalog_positives": 0.5660997503914668,
+      "median_baskets_per_user_in_split": 1.0,
+      "median_basket_size": 15.0,
+      "median_history_baskets": 10.0,
+      "first_target_time": "2011-06-01 07:37:00",
+      "last_target_time": "2011-08-31 17:16:00"
+    },
+    {
+      "split": "test",
+      "transaction_rows": 168024,
+      "users": 2967,
+      "products": 3037,
+      "baskets": 7000,
+      "samples_with_history": 6372,
+      "no_history_baskets": 628,
+      "main_metric_samples": 6198,
+      "empty_positive_samples": 174,
+      "empty_positive_fraction": 0.027306967984934087,
+      "target_item_occurrences": 148292,
+      "in_catalog_target_item_occurrences": 116624,
+      "outside_catalog_target_item_occurrences": 31668,
+      "target_catalog_coverage": 0.786448358643757,
+      "repeat_fraction_all_target_items": 0.4810981037412672,
+      "repeat_fraction_in_catalog_positives": 0.5476917272602552,
+      "median_baskets_per_user_in_split": 1.0,
+      "median_basket_size": 16.0,
+      "median_history_baskets": 9.0,
+      "first_target_time": "2011-09-01 08:25:00",
+      "last_target_time": "2011-12-09 12:50:00"
+    }
+  ],
+  "audit_users": 20,
+  "audit_automated_pass": true
+}

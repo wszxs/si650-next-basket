@@ -1,0 +1,128 @@
+{
+  "scope": "Online Retail II test only, rolling observed histories, frozen train catalog and weights",
+  "main": [
+    "uniform",
+    "popularity",
+    "repurchase",
+    "sasrec",
+    "permuted",
+    "semantic"
+  ],
+  "extra": [
+    "repurchase20",
+    "exact_permuted",
+    "exact_semantic",
+    "history_popularity",
+    "history_permuted",
+    "history_semantic",
+    "discovery"
+  ],
+  "primary_metric": "ndcg_at_10",
+  "k": 20,
+  "seed": 650,
+  "checkpoints": {
+    "sasrec": {
+      "path": "outputs/stage3/checkpoints/sasrec.pt",
+      "sha256": "f91b4f7abc628bf5ddda0d8b8a31a0725aea61cf2e3527cde8412a67ed402e7b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    },
+    "semantic": {
+      "path": "outputs/stage3/checkpoints/semantic.pt",
+      "sha256": "17efc9c66a984ddf640d3bb7d1c968f0bde1b0f2d2c8ca8b674ca0db2a276ec0",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 1
+    },
+    "random": {
+      "path": "outputs/stage3/checkpoints/random.pt",
+      "sha256": "71aeb6b24881698ddf0058bcfb6faf5b3efbe6a51f960dac2ff87bdb73bd8a9b",
+      "epoch": 5,
+      "validation_rankings_replayed": 3636,
+      "amp_skipped_steps": 0
+    }
+  },
+  "params": {
+    "popularity": {
+      "decay": 0.9,
+      "weight": 0.1
+    },
+    "semantic": {
+      "decay": 0.9,
+      "weight": 0.1
+    }
+  },
+  "minimum": 1,
+  "paired_contrasts": [
+    [
+      "semantic",
+      "permuted"
+    ],
+    [
+      "semantic",
+      "sasrec"
+    ],
+    [
+      "semantic",
+      "repurchase"
+    ],
+    [
+      "exact_semantic",
+      "semantic"
+    ],
+    [
+      "exact_semantic",
+      "exact_permuted"
+    ],
+    [
+      "history_semantic",
+      "exact_semantic"
+    ],
+    [
+      "history_semantic",
+      "repurchase"
+    ],
+    [
+      "history_semantic",
+      "repurchase20"
+    ],
+    [
+      "history_semantic",
+      "history_popularity"
+    ],
+    [
+      "history_semantic",
+      "history_permuted"
+    ],
+    [
+      "discovery",
+      "history_semantic"
+    ]
+  ],
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 650,
+    "unit": "customer",
+    "metrics": [
+      "ndcg_at_10",
+      "recall_at_20"
+    ],
+    "interval": "percentile 95%, unadjusted"
+  },
+  "hashes": {
+    "scripts/run_final_test.py": "6f52ff2d62eb3fbadeccb5859df53dffb0c6b31bb235a49b734ad3cedd7b0374",
+    "scripts/baseline_models.py": "8d2efcf1b0e2a2d57bda4cbebd47b434d6c1105071ba625f1aa7ed572a2311f0",
+    "scripts/evaluation.py": "be50faffbf8134ba6ff9350f33a3571e58499d091355318bf0cd8f351f987b8a",
+    "scripts/final_retrieval.py": "0abc16d80314f255cd84fbfc4b3a9e8fdc57d7e3a2d526971850b4c6258a4043",
+    "scripts/discovery_slots.py": "ea3ae70703dfe6d32987d0eb8473afcef8e6415e92b618be82375f8fc6a7406f",
+    "scripts/select_retrieval.py": "51a1fae672201b3fd173ac15ca6e4ddd3d3f20974fba807bd1b27f8a7680f3b2",
+    "data/frozen_manifest.json": "450bbf1e8bcb8d93ecd01c0c3e4d84f91a8e3d38e8bb92aea23b2816217e8ed0",
+    "configs/stage2.json": "e578a717e2cec2c654fce39d46df66658c29e50bec3d9071b9f5790e7b8ec210",
+    "configs/stage3.json": "6b34b10284b939c3b0e8cfdf318bf9afda382e3be1dfbf39b82a1123cc7a07a0",
+    "reports/stage3/validation_training/verified_checkpoints.json": "ec83b3fdd78ad7db75888ed44e679011e702c1aada66e0da3199e640109f26d1",
+    "reports/final_evaluation/selection.json": "78d7fa0ce17dbe57a51715d30929ce16a8359b91656226b41fd4f1bf238e66d9",
+    "reports/final_evaluation/slots.json": "dc8e62d8c68b1c60f24c5bcffff39e32a80a0cbeab37cb2346bc05ce250e4e05"
+  },
+  "frozen_utc": "2026-12-12T21:54:51.426270+00:00"
+}

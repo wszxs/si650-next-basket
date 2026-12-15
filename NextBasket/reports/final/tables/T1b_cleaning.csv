@@ -1,0 +1,9 @@
+rule,before_rows,removed_rows,remaining_rows
+missing_customer_id,1067371,243007,824364
+missing_invoice_product_or_time,824364,0,824364
+cancelled_invoice,824364,18744,805620
+nonpositive_or_missing_quantity,805620,0,805620
+nonpositive_or_missing_price,805620,71,805549
+non_merchandise_code,805549,2898,802651
+exact_duplicate_raw_row,802651,26055,776596
+outside_study_dates,776596,0,776596

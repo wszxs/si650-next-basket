@@ -1,0 +1,23 @@
+2026-12-13T01:07:11.595714 python -B supplement/train_variant.py --history 20 --seed 651 --model semantic 9d183a6d3b0b83a0159dab92f1035c55c4e865deea7e0d745b9b930330492352
+START h20_s651 semantic
+semantic epoch 1 baskets 6400 / 20555
+semantic epoch 1 baskets 12800 / 20555
+semantic epoch 1 baskets 19200 / 20555
+semantic {"epoch": 1, "training_loss": 7.879396471029591, "training_seconds": 59.69341600000189, "amp_skipped_steps": 0, "order_sha256": "1046ad86e04cb216a14406692921c1a9dfbc82541f41023b488333cf082564b8", "validation_seconds": 6.681558700001915, "ndcg_at_10": 0.13446473313889085, "recall_at_20": 0.1269865337173433, "hit_rate_at_20": 0.645260796410544, "catalog_coverage_at_20": 0.0743019403691434}
+semantic epoch 2 baskets 6400 / 20555
+semantic epoch 2 baskets 12800 / 20555
+semantic epoch 2 baskets 19200 / 20555
+semantic {"epoch": 2, "training_loss": 7.444205944406467, "training_seconds": 59.07955539999966, "amp_skipped_steps": 0, "order_sha256": "220e74ff6d3d6e92f5766f3462acc3039acf1d5dbf37ee20bb203d3f75cb5eba", "validation_seconds": 5.789099999994505, "ndcg_at_10": 0.1396553083736259, "recall_at_20": 0.1345259475905616, "hit_rate_at_20": 0.6620863712843522, "catalog_coverage_at_20": 0.10198769522006626}
+semantic epoch 3 baskets 6400 / 20555
+semantic epoch 3 baskets 12800 / 20555
+semantic epoch 3 baskets 19200 / 20555
+semantic {"epoch": 3, "training_loss": 7.3252693639999755, "training_seconds": 56.60141920000024, "amp_skipped_steps": 0, "order_sha256": "ddef821ff082bdd381795a483b3bbcd3e4bfd8440a00f24fe97cc4d275de04a0", "validation_seconds": 6.285740200000873, "ndcg_at_10": 0.14450163479425301, "recall_at_20": 0.14117199180711093, "hit_rate_at_20": 0.6564778463264161, "catalog_coverage_at_20": 0.12210127780407004}
+semantic epoch 4 baskets 6400 / 20555
+semantic epoch 4 baskets 12800 / 20555
+semantic epoch 4 baskets 19200 / 20555
+semantic {"epoch": 4, "training_loss": 7.2479251270484415, "training_seconds": 56.99132680000184, "amp_skipped_steps": 0, "order_sha256": "5e4686a92fa0fb06a8b0cb1ecda03c065b10ce7632810e673e728a0843d8589c", "validation_seconds": 6.102125199999136, "ndcg_at_10": 0.15535747048030635, "recall_at_20": 0.15235272742773576, "hit_rate_at_20": 0.6811553561413348, "catalog_coverage_at_20": 0.14103170847136773}
+semantic epoch 5 baskets 6400 / 20555
+semantic epoch 5 baskets 12800 / 20555
+semantic epoch 5 baskets 19200 / 20555
+semantic {"epoch": 5, "training_loss": 7.187350426958994, "training_seconds": 37359.079658099996, "amp_skipped_steps": 0, "order_sha256": "4ee261285c680d93b15a8a06c1c6d4bcd816e14749e9e8a73a9a69f249b6a790", "validation_seconds": 3.6946535000024596, "ndcg_at_10": 0.15162990024429865, "recall_at_20": 0.15165101841308135, "hit_rate_at_20": 0.6789119461581604, "catalog_coverage_at_20": 0.1654046379555135}
+COMPLETED semantic {'ndcg_at_10': 0.15535747048030635, 'recall_at_20': 0.15235272742773576, 'hit_rate_at_20': 0.6811553561413348, 'catalog_coverage_at_20': 0.14103170847136773}

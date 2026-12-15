@@ -1,0 +1,27 @@
+{
+  "split": "validation",
+  "post_hoc": true,
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ],
+  "targets": {
+    "distant": 2080,
+    "recent": 34434,
+    "new": 27987
+  },
+  "score": "Add weight * log1p(count before last 20 baskets) for items absent from those 20.",
+  "baseline_verified": true,
+  "script_sha256": "f711dbb8d65f138ed903acaf7de06152266f5d22c0d54efb999d25d17d02a10c",
+  "note": "Sensitivity analysis only. No test predictions, no replacement of selected models."
+}

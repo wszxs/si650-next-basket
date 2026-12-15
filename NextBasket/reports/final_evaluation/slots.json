@@ -1,0 +1,8 @@
+{
+  "split": "validation",
+  "minimum": 1,
+  "rule": "Protect top ten. Maximize validation new-to-user recall with at most 0.01 absolute overall recall loss vs history_semantic. Prefer fewer slots on ties.",
+  "selection_sha256": "78d7fa0ce17dbe57a51715d30929ce16a8359b91656226b41fd4f1bf238e66d9",
+  "script_sha256": "ea3ae70703dfe6d32987d0eb8473afcef8e6415e92b618be82375f8fc6a7406f",
+  "slots_grid_sha256": "b025c00ed4defcecb46d5b690087c8d6cc5c4199ae3eae6484d4d0496b6306e4"
+}

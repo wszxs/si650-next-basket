@@ -1,0 +1,37 @@
+{
+  "split": "validation",
+  "passed": true,
+  "seed": 650,
+  "decay": 0.9,
+  "weight": 0.1,
+  "note": "Previous selection held fixed across semantic, permuted and popularity. No new grid search.",
+  "command": "python -B supplement/fusion.py",
+  "selection_sha256": "78d7fa0ce17dbe57a51715d30929ce16a8359b91656226b41fd4f1bf238e66d9",
+  "source_checks": [
+    "history_popularity",
+    "history_semantic",
+    "exact_semantic"
+  ],
+  "script_sha256": "364eeb1f59745722510d8bed5b85cf0d51624cae098ed7321a8ba043a2e3f939",
+  "prediction_sha256": {
+    "history_popularity": "48cefbe30e058f0ac04e04bdb4e7377de402320175a7550353913ab590fd0224",
+    "exact_semantic": "ddc62e4ad4e924ca42cf2070b226cae0eefc4b51f4c3fee894c32e613e3dcf82",
+    "history_semantic": "6cf3e90bace046c39d49048b837ee40de5251fc29e8b36dd4faa11da00d0175d",
+    "exact_permuted": "b2649c6ffc2237524489b9acb39f6e9f26e9aab0ddde6a57109719f371ccec2b",
+    "history_permuted": "f7134fae66b1f7c76ff350374b654aa0990acc2c4ce06da93df2ee1b1d5d14e6"
+  },
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ]
+}

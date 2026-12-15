@@ -1,0 +1,3 @@
+seed,method,common_exact_misses,same_first_token,same_two_tokens,first_token_rate,two_token_rate
+650,semantic,55919,26730,6220,0.478012840001,0.111232318175
+650,permuted,55919,35011,4239,0.626102040451,0.0758060766466

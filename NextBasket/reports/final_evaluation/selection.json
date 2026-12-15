@@ -1,0 +1,52 @@
+{
+  "split": "validation",
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ],
+  "checkpoints_sha256": "ec83b3fdd78ad7db75888ed44e679011e702c1aada66e0da3199e640109f26d1",
+  "history": 20,
+  "decays": [
+    1.0,
+    0.9,
+    0.75,
+    0.5
+  ],
+  "weights": [
+    0.025,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "params": {
+    "popularity": {
+      "decay": 0.9,
+      "weight": 0.1
+    },
+    "semantic": {
+      "decay": 0.9,
+      "weight": 0.1
+    }
+  },
+  "rule": "Highest validation nDCG@10 per source. First grid entry wins ties. Permuted hybrid uses semantic settings.",
+  "score": "log1p(sum(decay ** basket_age)) + weight * log(source). Popularity uses training basket counts. Generator uses full joint SID probabilities over valid codes without beam pruning.",
+  "seed": 650,
+  "grid_sha256": "98264db1d5d51b2e2f21a5df02c7cc33cc98484a65af521094d48510135e4186",
+  "implementation_sha256": {
+    "final_retrieval.py": "0abc16d80314f255cd84fbfc4b3a9e8fdc57d7e3a2d526971850b4c6258a4043",
+    "select_retrieval.py": "51a1fae672201b3fd173ac15ca6e4ddd3d3f20974fba807bd1b27f8a7680f3b2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "split": "validation",
+  "post_hoc": true,
+  "inputs": [
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    }
+  ],
+  "rule": "Only swap when all 20 items are repeats and the score gap from rank 20 to the best unseen item is at or below the threshold.",
+  "original_policies_reproduced": true,
+  "script_sha256": "a88a976b8cd68453906f86f72a98afdd2cff252a62b45d67298ebd0a4b94fbca",
+  "note": "Exploratory sensitivity analysis only. No independent estimate or change to the test protocol."
+}

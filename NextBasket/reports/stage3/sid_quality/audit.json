@@ -1,0 +1,122 @@
+{
+  "catalog_size": 4226,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "latest_description": "2011-05-31 12:11:00",
+  "training_end_exclusive": "2011-06-01",
+  "quantizer": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_text_tokens": 256,
+    "levels": 2,
+    "centroids_per_level": 32,
+    "kmeans_n_init": 10,
+    "kmeans_max_iter": 100,
+    "collision_suffix": "zero-based product-id order within each code pair; third token always present"
+  },
+  "code_vocab_sizes": [
+    32,
+    32,
+    37
+  ],
+  "collision": {
+    "unique_pairs": 722,
+    "singleton_pairs": 145,
+    "shared_pairs": 577,
+    "products_in_shared_pairs": 4081,
+    "nonzero_suffixes": 3504,
+    "largest_group": 37,
+    "unique_complete_ids": 4226,
+    "size_histogram": {
+      "1": 145,
+      "2": 91,
+      "3": 71,
+      "4": 65,
+      "5": 61,
+      "6": 36,
+      "7": 50,
+      "8": 40,
+      "9": 25,
+      "10": 24,
+      "11": 19,
+      "12": 17,
+      "13": 13,
+      "14": 14,
+      "15": 8,
+      "16": 7,
+      "17": 2,
+      "18": 6,
+      "19": 7,
+      "20": 2,
+      "21": 5,
+      "22": 5,
+      "23": 4,
+      "24": 1,
+      "25": 2,
+      "27": 1,
+      "37": 1
+    }
+  },
+  "residual_quantization": {
+    "sklearn": "1.7.2",
+    "levels": [
+      {
+        "level": 1,
+        "seed": 650,
+        "nearest_matches": 4226,
+        "refit_matches": 4226,
+        "max_abs_center_difference": 1.4901161193847656e-08
+      },
+      {
+        "level": 2,
+        "seed": 651,
+        "nearest_matches": 4226,
+        "refit_matches": 4226,
+        "max_abs_center_difference": 1.1175870895385742e-08
+      }
+    ],
+    "mean_squared_residual_norm": [
+      0.9999999991234028,
+      0.6176156264927425,
+      0.5248332458151004
+    ],
+    "reduction_fraction": 0.4751667537248322
+  },
+  "prefix_metrics": [
+    {
+      "assignment": "semantic",
+      "prefix_length": 1,
+      "pairs": 346124,
+      "mean_cosine": 0.3572321534069374
+    },
+    {
+      "assignment": "random",
+      "prefix_length": 1,
+      "pairs": 346124,
+      "mean_cosine": 0.1993074833933769
+    },
+    {
+      "assignment": "semantic",
+      "prefix_length": 2,
+      "pairs": 20006,
+      "mean_cosine": 0.5075384647269349
+    },
+    {
+      "assignment": "random",
+      "prefix_length": 2,
+      "pairs": 20006,
+      "mean_cosine": 0.1978504668969225
+    }
+  ],
+  "permutation_seed": 650,
+  "verified_permutation": true,
+  "verified_catalog_mapping": true,
+  "sha256": {
+    "data/processed/retail/catalog.parquet": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c",
+    "configs/stage1.json": "a5fd8a05b94f96d717a8713d1e8501c1e01673342fcfd9ebe67091cd39f0654c",
+    "configs/stage3.json": "6b34b10284b939c3b0e8cfdf318bf9afda382e3be1dfbf39b82a1123cc7a07a0",
+    "reports/stage3/code_audit.json": "25dbd50c8c011b3aba8701199ba856bf14b7763bc8e2a07184cdbd6c4feff79d",
+    "outputs/stage3/catalog_embeddings.npy": "92024ac442910fae0db1a75efbc001136045b35ade4219b2b3e4433adbebda4e",
+    "outputs/stage3/product_codes.npz": "3b29909e1a5cf1e907345c187df46250d9ac92a407096e157a72c8715ade03c7",
+    "outputs/stage3/product_code_mapping.json": "9dde20554c970b28ce7164f1b30d4bb525e0bfa6c1112fe334e357ceaaf83015"
+  }
+}

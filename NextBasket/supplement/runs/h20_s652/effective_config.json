@@ -1,0 +1,52 @@
+{
+  "stage": "Week 9 full-validation neural pilot",
+  "seed": 652,
+  "history_baskets": 20,
+  "within_basket": "mean pooling of all item representations; no item order or item-count truncation",
+  "model_dim": 128,
+  "heads": 4,
+  "encoder_layers": 2,
+  "decoder_layers": 2,
+  "feedforward_dim": 256,
+  "dropout": 0.1,
+  "epochs": 5,
+  "batch_baskets": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "gradient_clip_norm": 1.0,
+  "checkpoint_selection": "highest complete-validation nDCG@10 across five epochs; earliest wins ties",
+  "recommendation_scope": "all 20555 training samples; all 3636 validation samples; same catalog and evaluator as Stage 2",
+  "generator_objective": "sum token cross-entropies for each target item, mean over target items within each basket, then mean over baskets",
+  "sasrec_objective": "full-catalog softmax cross-entropy with uniform target distribution over basket positives",
+  "semantic_codes": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_text_tokens": 256,
+    "levels": 2,
+    "centroids_per_level": 32,
+    "kmeans_n_init": 10,
+    "kmeans_max_iter": 100,
+    "collision_suffix": "zero-based product-id order within each code pair; third token always present"
+  },
+  "random_codes": "seeded permutation of the same complete unique semantic code tuples across products",
+  "decode": {
+    "beam_width": 20,
+    "return_k": 20,
+    "constraint": "valid code trie; full position-vocabulary log probabilities before masking; no local renormalization"
+  },
+  "cross_encoder": {
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "max_tokens": 256,
+    "query_max_tokens": 64,
+    "batch_size": 32,
+    "fine_tuning": false,
+    "scope": "all 84293 validation candidate pairs; raw relevance logits"
+  },
+  "test_policy": "no test sample scoring or checkpoint selection",
+  "pilot_deviations_from_initial_notes": [
+    "pool code-derived item representations within each basket to preserve basket order without long item-token sequences",
+    "five fixed training epochs instead of the proposed upper limit of twenty; select best validation checkpoint",
+    "neural cross-encoder truncates at 256 tokens with query capped at 64; Stage 2 BM25 used full text"
+  ],
+  "history_limit": 20,
+  "codebook_seed": 650
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "seed": 650,
+  "retail": {
+    "train_start": "2009-12-01",
+    "validation_start": "2011-06-01",
+    "test_start": "2011-09-01",
+    "end_exclusive": "2011-12-10",
+    "product_code_regex": "^[0-9]{5}[A-Za-z]*$",
+    "merchandise_code_exceptions": ["PADS", "SP1002"],
+    "basket_rule": "customer+invoice; timestamp=max(line timestamp); merge same-customer exact-time orders",
+    "history_rule": "all strictly earlier baskets; rolling observed history; at least one prior basket",
+    "catalog_rule": "all valid training-period products; first nonempty training description",
+    "unknown_item_index": 0,
+    "no_future_frequency_filter": true
+  },
+  "esci": {
+    "commit": "7916cdf6ab75a462e77f20ab40428a10923998d5",
+    "locale": "us",
+    "small_version": 1,
+    "validation_fraction": 0.2,
+    "query_normalization": "Unicode NFKC + casefold + whitespace collapse (split grouping only)",
+    "split_algorithm": "sort normalized query groups by SHA256(seed:query); take ceil(0.2 * groups) for validation",
+    "text_fields": ["product_title", "product_description", "product_brand", "product_color"],
+    "text_normalization": "strip HTML tags; unescape HTML entities; collapse whitespace; preserve case",
+    "official_test_policy": "preserve official test; report cross-split normalized-query overlap"
+  },
+  "course": {
+    "progress_check_due_date": "2026-11-09",
+    "timezone": "America/New_York",
+    "source": "user confirmed due today",
+    "exact_due_time": null,
+    "rubric": "not provided / user could not find",
+    "current_delivery_scope": "Week 7 / stage 1 only; Week 8-9 results not claimed"
+  }
+}

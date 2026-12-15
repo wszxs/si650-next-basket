@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "source_manifest_sha256": "6cc29e15229ba751eac8b15fa28ebe8603277e744a4605758d00081a6f37ce93",
+  "files": [
+    {
+      "path": "configs/stage1.json",
+      "bytes": 1653,
+      "sha256": "a5fd8a05b94f96d717a8713d1e8501c1e01673342fcfd9ebe67091cd39f0654c"
+    },
+    {
+      "path": "data/processed/esci/products.parquet",
+      "bytes": 329279130,
+      "sha256": "2fa85ee3acde39deef826e16c3eed25e923287667c327da78e9e61cc99a83086"
+    },
+    {
+      "path": "data/processed/esci/queries.parquet",
+      "bytes": 1277018,
+      "sha256": "5eace9da07b1a092879262b195b6eb5d6306c079fc0dbf844029a918cd9fb475"
+    },
+    {
+      "path": "data/processed/esci/test_candidates.parquet",
+      "bytes": 3138857,
+      "sha256": "a04741fb1f459499d95174024d92ff4bfeff04aebfd186c60e53052158d8715b"
+    },
+    {
+      "path": "data/processed/esci/train_candidates.parquet",
+      "bytes": 5403989,
+      "sha256": "f94026bf21a79555e7fde3bc818c13d0366800b2b7d8d4f691e47b759cd19156"
+    },
+    {
+      "path": "data/processed/esci/validation_candidates.parquet",
+      "bytes": 1591746,
+      "sha256": "48b594eb28f06d71d4f6868ab3f04a27e51f8d0ec8df837f0996f2154998eaf2"
+    },
+    {
+      "path": "data/processed/retail/baskets.parquet",
+      "bytes": 3794482,
+      "sha256": "353c33d9d14657839a7a329eec30a1008b39d8fb03208f0c4df069a842c5dd03"
+    },
+    {
+      "path": "data/processed/retail/catalog.parquet",
+      "bytes": 209620,
+      "sha256": "8a78a35732e0f84946344316757f11ecee9d36bb5f76b9f8791a9ac9c69b5e5c"
+    },
+    {
+      "path": "data/processed/retail/clean_transactions.parquet",
+      "bytes": 8951663,
+      "sha256": "b36e644811ed1cf48b2fc814e2e0d24ca8f31518db73cdb3baedcab048bb14a4"
+    },
+    {
+      "path": "data/processed/retail/excluded_rows.parquet",
+      "bytes": 2215101,
+      "sha256": "12f9d453221001ea5e13256402eb051dda7adc965dd95dcafd50e9ff16112015"
+    },
+    {
+      "path": "data/processed/retail/test_samples.parquet",
+      "bytes": 1276010,
+      "sha256": "07b9d71d478c377395170e944da95fc6438fb70435b349480d604a8667f74e35"
+    },
+    {
+      "path": "data/processed/retail/train_samples.parquet",
+      "bytes": 2718738,
+      "sha256": "ab9ccdb1b8e188b07fde5e78acb16aafaf2a58d7738ba04cd146ccc4546cf185"
+    },
+    {
+      "path": "data/processed/retail/validation_samples.parquet",
+      "bytes": 731325,
+      "sha256": "0ead14a695dcfd7ed50a490fda62d8bcfe830804af554c9da8999898604298a4"
+    },
+    {
+      "path": "scripts/build_stage1_report.py",
+      "bytes": 14977,
+      "sha256": "68b2a92f13bc1b89633737337d994feea938453e6a95cf4df8d566ed52919e8b"
+    },
+    {
+      "path": "scripts/fetch_data.py",
+      "bytes": 4867,
+      "sha256": "73f87bb7ff8612d6ddea5028e343e1a8f4b0a0071e9d77d0912dbd9f0d6741bb"
+    },
+    {
+      "path": "scripts/prepare_stage1.py",
+      "bytes": 21846,
+      "sha256": "a1ad0decc9959403c28bff8f9522297451b7397c179e17e5af5d253d80a45985"
+    },
+    {
+      "path": "scripts/verify_stage1.py",
+      "bytes": 10637,
+      "sha256": "8e5dba3737540a9705ab279dd9e8f8c1b5b371b6c899d7ac7d34cc33f0f10a08"
+    }
+  ]
+}

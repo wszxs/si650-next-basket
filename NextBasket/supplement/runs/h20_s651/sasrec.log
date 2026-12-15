@@ -1,0 +1,23 @@
+2026-12-13T11:40:17.464187 python -B supplement/train_variant.py --history 20 --seed 651 --model sasrec 9d183a6d3b0b83a0159dab92f1035c55c4e865deea7e0d745b9b930330492352
+START h20_s651 sasrec
+sasrec epoch 1 baskets 6400 / 20555
+sasrec epoch 1 baskets 12800 / 20555
+sasrec epoch 1 baskets 19200 / 20555
+sasrec {"epoch": 1, "training_loss": 11.547589991278846, "training_seconds": 29.73300510000263, "amp_skipped_steps": 0, "order_sha256": "1046ad86e04cb216a14406692921c1a9dfbc82541f41023b488333cf082564b8", "validation_seconds": 1.661593199998606, "ndcg_at_10": 0.09432125089782376, "recall_at_20": 0.09089666659657124, "hit_rate_at_20": 0.574032529444756, "catalog_coverage_at_20": 0.05868433506862281}
+sasrec epoch 2 baskets 6400 / 20555
+sasrec epoch 2 baskets 12800 / 20555
+sasrec epoch 2 baskets 19200 / 20555
+sasrec {"epoch": 2, "training_loss": 7.666862946025242, "training_seconds": 28.522865799997817, "amp_skipped_steps": 0, "order_sha256": "220e74ff6d3d6e92f5766f3462acc3039acf1d5dbf37ee20bb203d3f75cb5eba", "validation_seconds": 1.5405941999924835, "ndcg_at_10": 0.12179681516271249, "recall_at_20": 0.10998681017966484, "hit_rate_at_20": 0.6149747616376893, "catalog_coverage_at_20": 0.09678182678655939}
+sasrec epoch 3 baskets 6400 / 20555
+sasrec epoch 3 baskets 12800 / 20555
+sasrec epoch 3 baskets 19200 / 20555
+sasrec {"epoch": 3, "training_loss": 7.373539612908573, "training_seconds": 27.570335299998987, "amp_skipped_steps": 0, "order_sha256": "ddef821ff082bdd381795a483b3bbcd3e4bfd8440a00f24fe97cc4d275de04a0", "validation_seconds": 1.4734965999959968, "ndcg_at_10": 0.13572160280847426, "recall_at_20": 0.1256189445369993, "hit_rate_at_20": 0.6360067302299495, "catalog_coverage_at_20": 0.10340747752011359}
+sasrec epoch 4 baskets 6400 / 20555
+sasrec epoch 4 baskets 12800 / 20555
+sasrec epoch 4 baskets 19200 / 20555
+sasrec {"epoch": 4, "training_loss": 7.231466432198849, "training_seconds": 27.41447750000225, "amp_skipped_steps": 0, "order_sha256": "5e4686a92fa0fb06a8b0cb1ecda03c065b10ce7632810e673e728a0843d8589c", "validation_seconds": 1.4061401999933878, "ndcg_at_10": 0.15258809052114955, "recall_at_20": 0.14236920516498083, "hit_rate_at_20": 0.6833987661245092, "catalog_coverage_at_20": 0.12423095125414103}
+sasrec epoch 5 baskets 6400 / 20555
+sasrec epoch 5 baskets 12800 / 20555
+sasrec epoch 5 baskets 19200 / 20555
+sasrec {"epoch": 5, "training_loss": 7.1251206214513205, "training_seconds": 27.52271780000592, "amp_skipped_steps": 0, "order_sha256": "4ee261285c680d93b15a8a06c1c6d4bcd816e14749e9e8a73a9a69f249b6a790", "validation_seconds": 1.446121300003142, "ndcg_at_10": 0.1705150201354726, "recall_at_20": 0.1588280167276767, "hit_rate_at_20": 0.7019068984856983, "catalog_coverage_at_20": 0.15641268338854708}
+COMPLETED sasrec {'ndcg_at_10': 0.1705150201354726, 'recall_at_20': 0.1588280167276767, 'hit_rate_at_20': 0.7019068984856983, 'catalog_coverage_at_20': 0.15641268338854708}
